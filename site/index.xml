@@ -6,23 +6,23 @@
       <description>Últimas 10 notas on ia-news</description>
       <generator>Quartz -- quartz.jzhao.xyz</generator>
       <item>
-    <title>ia-news</title>
-    <link>https://developer-iperez.github.io/ia-news-pages/</link>
-    <guid>https://developer-iperez.github.io/ia-news-pages/</guid>
-    <description><![CDATA[ Fichas en español sobre vídeos de inteligencia artificial. Ver fichas. ]]></description>
-    <pubDate>Sat, 28 Nov 2026 14:49:12 GMT</pubDate>
-  </item><item>
     <title>Ficha de prueba</title>
     <link>https://developer-iperez.github.io/ia-news-pages/videos/416243644566475f313233/</link>
     <guid>https://developer-iperez.github.io/ia-news-pages/videos/416243644566475f313233/</guid>
     <description><![CDATA[ Esta ficha sintética comprueba la ruta y la revisión del catálogo. ]]></description>
-    <pubDate>Sat, 28 Nov 2026 14:49:12 GMT</pubDate>
+    <pubDate>Sat, 28 Nov 2026 16:10:46 GMT</pubDate>
   </item><item>
     <title>Fichas de vídeos</title>
     <link>https://developer-iperez.github.io/ia-news-pages/videos/</link>
     <guid>https://developer-iperez.github.io/ia-news-pages/videos/</guid>
     <description><![CDATA[ Las fichas publicadas aparecen en este índice. ]]></description>
-    <pubDate>Sat, 28 Nov 2026 14:49:12 GMT</pubDate>
+    <pubDate>Sat, 28 Nov 2026 16:10:46 GMT</pubDate>
+  </item><item>
+    <title>ia-news</title>
+    <link>https://developer-iperez.github.io/ia-news-pages/</link>
+    <guid>https://developer-iperez.github.io/ia-news-pages/</guid>
+    <description><![CDATA[ Fichas en español sobre vídeos de inteligencia artificial. Ver fichas. ]]></description>
+    <pubDate>Sat, 28 Nov 2026 16:10:46 GMT</pubDate>
   </item>
     </channel>
   </rss>
