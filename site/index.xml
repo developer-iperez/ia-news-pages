@@ -6,17 +6,23 @@
       <description>Últimas 10 notas on ia-news</description>
       <generator>Quartz -- quartz.jzhao.xyz</generator>
       <item>
-    <title>Fichas de vídeos</title>
-    <link>https://developer-iperez.github.io/ia-news-pages/videos/</link>
-    <guid>https://developer-iperez.github.io/ia-news-pages/videos/</guid>
-    <description><![CDATA[ Las fichas publicadas aparecen en este índice. ]]></description>
-    <pubDate>Tue, 01 Dec 2026 15:19:08 GMT</pubDate>
-  </item><item>
     <title>ia-news</title>
     <link>https://developer-iperez.github.io/ia-news-pages/</link>
     <guid>https://developer-iperez.github.io/ia-news-pages/</guid>
     <description><![CDATA[ Fichas en español sobre vídeos de inteligencia artificial. Ver fichas. ]]></description>
-    <pubDate>Tue, 01 Dec 2026 15:19:08 GMT</pubDate>
+    <pubDate>Tue, 01 Dec 2026 15:28:09 GMT</pubDate>
+  </item><item>
+    <title>Evolución hacia el desarrollo agéntico y especificaciones en la ingeniería de software</title>
+    <link>https://developer-iperez.github.io/ia-news-pages/videos/49346b71754f584d6f4141/</link>
+    <guid>https://developer-iperez.github.io/ia-news-pages/videos/49346b71754f584d6f4141/</guid>
+    <description><![CDATA[ Vídeo original: Scrum ya tiene SUSTITUTOS: Metodologías de IA Canal: Javier Garzás Ver vídeo El contenido aborda la transformación de los métodos tradicionales de desarrollo de software frente al avance de los ciclos agénticos y agentes de inteligencia artificial. ]]></description>
+    <pubDate>Tue, 01 Dec 2026 15:28:09 GMT</pubDate>
+  </item><item>
+    <title>Fichas de vídeos</title>
+    <link>https://developer-iperez.github.io/ia-news-pages/videos/</link>
+    <guid>https://developer-iperez.github.io/ia-news-pages/videos/</guid>
+    <description><![CDATA[ Las fichas publicadas aparecen en este índice. ]]></description>
+    <pubDate>Tue, 01 Dec 2026 15:28:09 GMT</pubDate>
   </item>
     </channel>
   </rss>
