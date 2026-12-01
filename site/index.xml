@@ -6,35 +6,17 @@
       <description>Últimas 10 notas on ia-news</description>
       <generator>Quartz -- quartz.jzhao.xyz</generator>
       <item>
-    <title>OpenAI propone límites al desarrollo de la IA y otras noticias de la semana</title>
-    <link>https://developer-iperez.github.io/ia-news-pages/videos/3530676631577558617463/</link>
-    <guid>https://developer-iperez.github.io/ia-news-pages/videos/3530676631577558617463/</guid>
-    <description><![CDATA[ Vídeo original: OpenAI pide ponerle un límite a la IA: noticias de la semana Canal: Fazt Ver vídeo Fazt repasa las métricas con las que OpenAI evalúa sus modelos y la propuesta de acordar límites comunes. ]]></description>
-    <pubDate>Tue, 01 Dec 2026 13:56:04 GMT</pubDate>
-  </item><item>
-    <title>Colas persistentes y recuperación</title>
-    <link>https://developer-iperez.github.io/ia-news-pages/videos/416243644566475f313233/</link>
-    <guid>https://developer-iperez.github.io/ia-news-pages/videos/416243644566475f313233/</guid>
-    <description><![CDATA[ Vídeo original: Vídeo de prueba Canal: ia-news Ver vídeo Un vídeo de prueba explica cómo guardar la cola y reanudar un trabajo tras reiniciar. ]]></description>
-    <pubDate>Tue, 01 Dec 2026 13:56:04 GMT</pubDate>
-  </item><item>
-    <title>Construcción de interfaces en lenguaje natural con Gemini y SQL Talk</title>
-    <link>https://developer-iperez.github.io/ia-news-pages/videos/706a356d524479396c4738/</link>
-    <guid>https://developer-iperez.github.io/ia-news-pages/videos/706a356d524479396c4738/</guid>
-    <description><![CDATA[ Vídeo original: AI Data Agent with Gemini API | Build with Google AI Canal: Google for Developers Ver vídeo El contenido explica cómo utilizar la inteligencia artificial de Gemini y su capacidad de llamada a funciones para traducir lenguaje natural en consultas SQL y llamadas a API, facilitando la i... ]]></description>
-    <pubDate>Tue, 01 Dec 2026 13:56:04 GMT</pubDate>
-  </item><item>
     <title>Fichas de vídeos</title>
     <link>https://developer-iperez.github.io/ia-news-pages/videos/</link>
     <guid>https://developer-iperez.github.io/ia-news-pages/videos/</guid>
     <description><![CDATA[ Las fichas publicadas aparecen en este índice. ]]></description>
-    <pubDate>Tue, 01 Dec 2026 13:56:04 GMT</pubDate>
+    <pubDate>Tue, 01 Dec 2026 14:26:57 GMT</pubDate>
   </item><item>
     <title>ia-news</title>
     <link>https://developer-iperez.github.io/ia-news-pages/</link>
     <guid>https://developer-iperez.github.io/ia-news-pages/</guid>
     <description><![CDATA[ Fichas en español sobre vídeos de inteligencia artificial. Ver fichas. ]]></description>
-    <pubDate>Tue, 01 Dec 2026 13:56:04 GMT</pubDate>
+    <pubDate>Tue, 01 Dec 2026 14:26:57 GMT</pubDate>
   </item>
     </channel>
   </rss>
